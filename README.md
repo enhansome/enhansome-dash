@@ -48,21 +48,21 @@ A curated list of awesome Dash (plotly) resources
 
 ## Component Libraries
 
-* [Awesome React](https://github.com/enaqx/awesome-react) ⭐ 75,453 | 🐛 54 | 📅 2026-09-04 - Helpful resources for developing React.js components.
-* [Awesome React Components](https://github.com/brillout/awesome-react-components) ⭐ 49,000 | 🐛 155 | 📅 2026-01-26 - Catalog of React.js components potentially interesting to be wrapped into Dash components.
-* [plotly-resampler](https://github.com/predict-idlab/plotly-resampler) ⭐ 1,212 | 🐛 62 | 🌐 Python | 📅 2026-10-04 - Wrapper for plotly figures that adds data downsampling (aggregating) functionality, enabling the visualization of large datasets.
-* [Dash Mantine Components](https://github.com/snehilvj/dash-mantine-components) ⭐ 730 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-30 - Collection of 40+ Dash components based on Mantine React Components library.
+* [Awesome React](https://github.com/enaqx/awesome-react) ⭐ 75,461 | 🐛 54 | 📅 2026-09-04 - Helpful resources for developing React.js components.
+* [Awesome React Components](https://github.com/brillout/awesome-react-components) ⭐ 49,011 | 🐛 157 | 📅 2026-01-26 - Catalog of React.js components potentially interesting to be wrapped into Dash components.
+* [plotly-resampler](https://github.com/predict-idlab/plotly-resampler) ⭐ 1,213 | 🐛 62 | 🌐 Python | 📅 2026-10-04 - Wrapper for plotly figures that adds data downsampling (aggregating) functionality, enabling the visualization of large datasets.
+* [Dash Mantine Components](https://github.com/snehilvj/dash-mantine-components) ⭐ 729 | 🐛 18 | 🌐 TypeScript | 📅 2026-11-30 - Collection of 40+ Dash components based on Mantine React Components library.
 * [Dash Core Components](https://github.com/plotly/dash-core-components) ⚠️ Archived
 * [sd-material-ui](https://github.com/StratoDem/sd-material-ui) ⚠️ Archived - StratoDem Analytics implementations of material-ui components for Dash.
 * [dash-uploader](https://github.com/np-8/dash-uploader) ⚠️ Archived - Upload component for Dash. Supports large data files.
 * [Dash HTML Components](https://github.com/plotly/dash-html-components) ⚠️ Archived
-* [dj-plotly-dash](https://github.com/pikhovkin/dj-plotly-dash) ⭐ 60 | 🐛 319 | 🌐 JavaScript | 📅 2026-12-01 - Plotly Dash fork for Django.
+* [dj-plotly-dash](https://github.com/pikhovkin/dj-plotly-dash) ⭐ 60 | 🐛 321 | 🌐 JavaScript | 📅 2026-12-02 - Plotly Dash fork for Django.
 * [dash-vega-components](https://github.com/altair-viz/dash-vega-components) ⭐ 46 | 🐛 0 | 🌐 Python | 📅 2024-08-11 - Dash component for Vega-Altair, Vega-Lite, and Vega charts.
 * [mydcc](https://github.com/jimmybow/mydcc) ⭐ 37 | 🐛 4 | 🌐 JavaScript | 📅 2018-05-19 - Extension of Dash Core Components.
 * [Dash PDF](https://github.com/ploomber/dash-pdf) ⭐ 25 | 🐛 1 | 🌐 JavaScript | 📅 2024-10-02 - Display inline PDFs
 * [Dash MUI](https://github.com/ploomber/dash-mui) ⭐ 20 | 🐛 4 | 🌐 JavaScript | 📅 2024-11-06 - Material UI components
-* [dash-flexbox-grid](https://github.com/pikhovkin/dash-flexbox-grid) ⭐ 20 | 🐛 13 | 🌐 Python | 📅 2026-12-01 - Wrapper around react-flexbox-grid for Plotly Dash.
-* [Dash Mosaic](https://github.com/ploomber/mosaic-python#dash-mosaic) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2024-10-04 - Display [Mosaic](https://github.com/uwdata/mosaic) ⭐ 1,415 | 🐛 165 | 🌐 TypeScript | 📅 2026-12-01 plots
+* [dash-flexbox-grid](https://github.com/pikhovkin/dash-flexbox-grid) ⭐ 20 | 🐛 13 | 🌐 Python | 📅 2026-12-02 - Wrapper around react-flexbox-grid for Plotly Dash.
+* [Dash Mosaic](https://github.com/ploomber/mosaic-python#dash-mosaic) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2024-10-04 - Display [Mosaic](https://github.com/uwdata/mosaic) ⭐ 1,417 | 🐛 159 | 🌐 TypeScript | 📅 2026-12-02 plots
 * [dash-dual-listbox](https://github.com/vivekvs1/dash-dual-listbox) ⭐ 11 | 🐛 7 | 🌐 Python | 📅 2024-08-31 - Wrapper around react-duallist.
 * [Dash React Simple Maps](https://github.com/ploomber/dash-react-simple-maps) ⭐ 9 | 🐛 0 | 🌐 JavaScript | 📅 2024-10-02 - Create interactive maps
 * [Dash Tabler Icons](https://github.com/ploomber/dash-tabler-icons) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2024-10-02 - Beautiful icons for your Dash apps
@@ -134,4 +134,4 @@ This work is licensed under a Creative Commons Attribution 4.0 International Lic
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
